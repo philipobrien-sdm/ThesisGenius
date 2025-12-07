@@ -51,5 +51,61 @@ Unlike typical "AI writing" tools that generate content *for* you, ThesisGenius 
 5. **Use Scratchpad:** Jot down ad-hoc ideas in the Scratchpad tab.
 6. **Export:** Use the sidebar to export your full portfolio as HTML or backup your data as JSON.
 
+
+## Installation
+
+# How to Run ThesisGenius on Google AI Studio 🚀
+
+ThesisGenius can run directly inside **Google AI Studio** by uploading a `.zip` file with the correct structure. Follow these steps to prepare and launch the app. Or just rhost it locally with python, npm or some other stack. CORS security for browsers can be tricky in windows.
+
+---
+
+## Step 1: Download the Project from GitHub
+
+1. On the main page of the GitHub repository, click the green **`<> Code`** button.  
+2. Select **Download ZIP**.  
+3. Save the file (e.g., `thesisgenius-main.zip`) to your computer.
+
+---
+
+## Step 2: Prepare the ZIP for AI Studio  
+⚠️ **CRITICAL:** Google AI Studio requires `index.html` to be **at the top level** of the zip file. GitHub downloads place everything inside a parent folder — you must remove this layer.
+
+### 1. Unzip the GitHub download  
+You will now have a folder such as `thesisgenius-main/`.
+
+### 2. Open the folder  
+Inside the `thesisgenius-main` directory, you should see all project files:
+
+- `index.html`  
+- `App.tsx`  
+- `components/`  
+- `constants.ts`  
+- `docs/`  
+- `index.tsx`  
+- `metadata.json`  
+- `README.md`  
+- `services/`  
+- `types.ts`
+
+### 3. Select the **contents**, not the folder  
+Stay inside the project folder.  
+Select **all** files and folders listed above.  
+
+Do **not** zip the outer folder (`thesisgenius-main`).  
+You must zip only its contents.
+
+### 4. Create the new ZIP file
+
+**Windows:**  
+Right-click → *Send to* → **Compressed (zipped) folder**
+
+**Mac:**  
+Right-click → **Compress [X] items**
+
+Rename the new archive to something like:
+
+
+
 ## Disclaimer
 This tool provides AI-generated insights and metrics which are estimates based on your input. They should be used for self-reflection purposes and not as an objective measure of academic performance.
