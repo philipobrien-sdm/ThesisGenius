@@ -1,5 +1,7 @@
 # ThesisGenius: Reflective Thesis Journal & Coach
 
+<img width="900" height="400" alt="Screenshot 2025-12-07 130436" src="https://github.com/user-attachments/assets/5569ce19-ba8b-439a-8ded-a50b598e3d06" />
+
 ThesisGenius is an AI-powered reflective journaling tool designed to support university students through the complex process of writing a thesis or dissertation.
 
 Unlike typical "AI writing" tools that generate content *for* you, ThesisGenius acts as a **"Reflective Mirror"**. It helps you structure your thoughts, track your emotional and technical growth, and document your journey without doing the academic work for you.
@@ -10,9 +12,15 @@ Unlike typical "AI writing" tools that generate content *for* you, ThesisGenius 
 - **Chat Interface:** Interact with an AI coach instructed to use the Socratic method. It asks probing questions to help you clarify your research question, methodology, and arguments.
 - **Guardrails:** The AI is strictly instructed **not** to draft text for you, ensuring academic integrity. It focuses on planning, structure, and emotional support.
 
+<img width="900" height="400" alt="Screenshot 2025-12-07 130447" src="https://github.com/user-attachments/assets/313b2820-1ca7-4b3b-89ae-20f584651c6b" />
+
+
 ### 2. 📊 Growth Metrics Dashboard
 - **Automated Tracking:** As you chat, the system analyzes your entries in the background to estimate your competency level (0-5) across 10 key dimensions (e.g., Research Question Clarity, Resilience, Technical Skills).
 - **Evidence-Based:** Hover over any metric in the dashboard to see the specific "evidence" or reason why the AI assigned that score based on your recent interactions.
+
+<img width="900" height="400" alt="Screenshot 2025-12-07 130504" src="https://github.com/user-attachments/assets/fbca757f-3757-4085-b357-180adab0b833" />
+
 
 ### 3. 📝 Structured Journaling & Self-Checks
 - **AI Drafting:** Generate structured weekly reflection reports based on your chat history, notes, and scratchpad.
